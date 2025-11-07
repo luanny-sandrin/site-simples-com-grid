@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="js" href="script1.js">
+</head>
+
+<body>
+<nav class="but">
+    <button type="button" id="btn"></button>
+    <button type="button" id="btn"></button>
+    <button type="button" id="btn"></button>
+    <button type="button" id="btn"></button>
+    <button type="button" id="btn"></button> 
+    <label class="switch">
+      <input type="checkbox" onclick="dark()">
+      <span class="slider round"></span>
+    </label> 
+  </nav>
+
+  <section class="card-grid">
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+    <button type="button" class="card1" onclick="abrir()"></button>
+  </section>
+
+  
+  <!-- Modal -->
+  <dialog id="modal">
+    <span class="close">&times;</span>
+ 
+    <p>  
+      <form action="menu">
+        <label>Nome: </label>
+
+  
+        <label>Endereço: </label>
+
+  
+        <label>CEP:</label>
+
+  
+        <label>CPF: </label>
+
+      
+        <label>Tel</label>
+
+  
+        <label>CNPJ: </label>
+
+  
+        <label>CÓDIGO: </label>
+
+  
+        <div class="botao" onclick="botao()"><button>Enviar</button></div>
+      </form>
+   </p>
+    <button onclick="fechar()">Fechar</button>
+  </dialog>
+  <footer>
+    <text>pagina simples com grid</text>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
